@@ -1,0 +1,8 @@
+[1;34m2026-12-04 12:25:12.330 [I] [sub/root.go:194] start frpc service for config file [gen.toml] with aggregated configuration
+[0m[1;34m2026-12-04 12:25:12.332 [I] [client/service.go:369] try to connect to server...
+[0m[1;34m2026-12-04 12:25:12.407 [I] [client/service.go:389] [fefa6a4f0a9bd24e] login to server success, get run id [fefa6a4f0a9bd24e]
+[0m[1;34m2026-12-04 12:25:12.407 [I] [proxy/proxy_manager.go:218] [fefa6a4f0a9bd24e] proxy added: [game-udp web]
+[0m[1;34m2026-12-04 12:25:12.415 [I] [client/control.go:174] [fefa6a4f0a9bd24e] [game-udp] start proxy success
+[0m[1;34m2026-12-04 12:25:12.415 [I] [client/control.go:174] [fefa6a4f0a9bd24e] [web] start proxy success
+[0m[1;34m2026-12-04 12:25:12.917 [I] [proxy/udp.go:90] [fefa6a4f0a9bd24e] [game-udp] incoming a new work connection for udp proxy, 127.0.0.1:7000
+[0m
