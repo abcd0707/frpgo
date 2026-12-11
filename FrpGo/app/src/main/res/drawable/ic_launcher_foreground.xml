@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 外圈光晕 -->
+    <path
+        android:strokeColor="#2E57C7F0"
+        android:strokeWidth="13"
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-23,0a23,23 0,1 1,46 0a23,23 0,1 1,-46 0z" />
+
+    <!-- 主环 -->
+    <path
+        android:strokeColor="#57C7F0"
+        android:strokeWidth="5"
+        android:fillColor="#00000000"
+        android:pathData="M54,54m-23,0a23,23 0,1 1,46 0a23,23 0,1 1,-46 0z" />
+
+    <!-- 左侧信号线 -->
+    <path
+        android:strokeColor="#80FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M19,50.5L26,50.5" />
+    <path
+        android:strokeColor="#59FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M19,58L25,58" />
+
+    <!-- 箭头 -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000"
+        android:pathData="M30,54L64,54" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M62,43.5L86,54L62,64.5Z" />
+</vector>
