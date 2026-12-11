@@ -1,0 +1,19 @@
+# 构建产物
+FrpGo/build/
+FrpGo/app/build/
+FrpGo/.gradle/
+FrpGo/local.properties
+
+# 内核原始二进制（由 tools/fetch-cores.sh 生成）
+FrpGo/app/src/main/jniLibs/arm64-v8a/*.so
+
+# 宣传片渲染中间产物
+promo/out/
+promo/frames/
+promo/*.wav
+
+# 签名密钥（测试用，绝不入库；首次构建会自动生成或按 README 自行提供）
+FrpGo/keystore/*.jks
+
+# 已编译 APK（Release 请自行构建；二进制大文件不放仓库）
+apk/*.apk
